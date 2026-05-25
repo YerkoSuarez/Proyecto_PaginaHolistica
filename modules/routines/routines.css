@@ -1,0 +1,277 @@
+/* --- ROUTINES MODULE STYLING --- */
+
+.routine-card {
+  cursor: pointer;
+}
+
+.routine-video-placeholder {
+  height: 200px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid rgba(0,0,0,0.03);
+}
+
+.play-icon-decor {
+  font-size: 3.5rem;
+  color: white;
+  background: rgba(0, 0, 0, 0.35);
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 6px; /* Offset for alignment */
+  backdrop-filter: blur(4px);
+  transition: var(--transition-smooth);
+}
+
+.routine-card:hover .play-icon-decor {
+  background: var(--color-primary);
+  transform: scale(1.15);
+  box-shadow: var(--shadow-glow);
+}
+
+.routine-duration-badge {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  background: rgba(15, 23, 42, 0.85);
+  color: white;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  font-family: var(--font-headings);
+}
+
+.routine-fav-btn {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: white;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-fast);
+}
+
+.routine-fav-btn:hover {
+  transform: scale(1.1);
+}
+
+.routine-fav-btn.active {
+  background: rgba(255, 107, 53, 0.1);
+}
+
+.routine-card-content {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.routine-card-content h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: var(--color-text-dark);
+}
+
+.routine-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 15px;
+}
+
+.routine-advice-preview {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+}
+
+.btn-routine-view {
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Modal video player simulated */
+.modal-video-player {
+  height: 340px;
+  margin: -35px -35px 25px -35px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  overflow: hidden;
+}
+
+.player-overlay {
+  text-align: center;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.player-play-btn {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  border: none;
+  font-size: 2.2rem;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-left: 8px;
+  box-shadow: 0 10px 25px rgba(255, 107, 53, 0.5);
+  transition: var(--transition-smooth);
+}
+
+.player-play-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 12px 30px rgba(255, 107, 53, 0.7);
+}
+
+.player-text {
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+  font-family: var(--font-headings);
+}
+
+.player-playing-state {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.9);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+  z-index: 15;
+}
+
+.playing-icon {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: var(--color-accent);
+  margin-bottom: 25px;
+  animation: pulse 1.5s infinite;
+}
+
+.playing-controls {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-bottom: 25px;
+}
+
+.timer-display {
+  font-family: var(--font-headings);
+  font-size: 3rem;
+  font-weight: 800;
+  color: white;
+}
+
+.player-progress-bar {
+  width: 80%;
+  height: 6px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.player-progress-fill {
+  height: 100%;
+  background: var(--color-secondary);
+  width: 0%;
+  transition: width 1s linear;
+}
+
+/* Exercises details */
+.exercises-list-section {
+  margin-top: 30px;
+}
+
+.exercises-list-section h3 {
+  font-size: 1.15rem;
+  margin-bottom: 20px;
+}
+
+.exercises-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.exercise-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background: var(--color-grey-light);
+  padding: 16px;
+  border-radius: var(--radius-md);
+}
+
+.ex-number {
+  background: var(--color-primary);
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-headings);
+  font-weight: 800;
+  font-size: 0.9rem;
+}
+
+.ex-info {
+  display: flex;
+  flex-direction: column;
+}
+
+.ex-name {
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--color-text-dark);
+}
+
+.ex-reps {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 768px) {
+  .exercises-grid {
+    grid-template-columns: 1fr;
+  }
+  .modal-video-player {
+    height: 250px;
+  }
+  .timer-display {
+    font-size: 2.2rem;
+  }
+}

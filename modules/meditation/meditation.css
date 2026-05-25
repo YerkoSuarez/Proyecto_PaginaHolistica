@@ -1,0 +1,585 @@
+/* --- MEDITATION MODULE STYLING --- */
+
+.quick-techniques-section {
+  margin-bottom: 40px;
+}
+
+.quick-techniques-section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 20px;
+}
+
+.techniques-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.technique-card {
+  padding: 20px 24px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  background: white;
+}
+
+.tech-icon {
+  font-size: 2.2rem;
+  background: rgba(76, 175, 80, 0.1);
+  width: 55px;
+  height: 55px;
+  border-radius: var(--radius-round);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.technique-card h4 {
+  font-size: 1rem;
+  margin-bottom: 4px;
+  color: var(--color-text-dark);
+}
+
+.technique-card p {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.meditation-split-layout {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 40px;
+  margin-bottom: 60px;
+}
+
+/* Audio Player Card */
+.audio-player-card {
+  background: linear-gradient(135deg, #1E293B, #0F172A);
+  color: white;
+  padding: 30px;
+  border: none;
+  position: relative;
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+.player-wave-decor {
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  height: 30px;
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+
+.wave-bar {
+  width: 3px;
+  height: 10px;
+  background: var(--color-secondary);
+  border-radius: 4px;
+}
+
+.wave-bar.playing {
+  animation: bounce-wave 0.8s ease-in-out infinite alternate;
+}
+
+.wave-bar.wb-1 { animation-delay: 0.1s; }
+.wave-bar.wb-2 { animation-delay: 0.3s; }
+.wave-bar.wb-3 { animation-delay: 0.5s; }
+.wave-bar.wb-4 { animation-delay: 0.2s; }
+.wave-bar.wb-5 { animation-delay: 0.4s; }
+
+@keyframes bounce-wave {
+  0% { height: 6px; }
+  100% { height: 28px; }
+}
+
+.player-category-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.audio-player-card h3 {
+  font-size: 1.4rem;
+  color: white;
+  margin-bottom: 8px;
+}
+
+.audio-player-card p {
+  font-size: 0.85rem;
+  color: #94A3B8;
+  margin-bottom: 25px;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.time-label {
+  font-size: 0.75rem;
+  font-family: var(--font-headings);
+  color: #94A3B8;
+  min-width: 36px;
+}
+
+.progress-bar-bg {
+  flex-grow: 1;
+  height: 6px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-secondary);
+  border-radius: 10px;
+}
+
+.control-buttons {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.control-btn {
+  background: none;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: var(--transition-fast);
+}
+
+.control-btn:hover {
+  color: white;
+}
+
+.control-btn.play {
+  background: var(--color-secondary);
+  color: white;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(76, 175, 80, 0.4);
+}
+
+.control-btn.play:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(76, 175, 80, 0.6);
+}
+
+/* Category Tabs */
+.categories-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.cat-tab-btn {
+  background: white;
+  border: 1px solid var(--color-grey-light);
+  padding: 8px 16px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: var(--font-headings);
+  font-size: 0.82rem;
+  font-weight: 600;
+  transition: var(--transition-fast);
+  color: var(--color-text-muted);
+}
+
+.cat-tab-btn:hover, .cat-tab-btn.active {
+  border-color: var(--color-secondary);
+  background: rgba(76, 175, 80, 0.05);
+  color: var(--color-secondary);
+}
+
+/* Meditations List */
+.meditations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.meditation-list-item {
+  background: white;
+  padding: 16px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(0,0,0,0.03);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.meditation-list-item:hover {
+  transform: translateX(4px);
+  border-color: var(--color-secondary);
+  box-shadow: var(--shadow-sm);
+}
+
+.meditation-list-item.active {
+  border-color: var(--color-secondary);
+  background: rgba(76, 175, 80, 0.04);
+}
+
+.track-play-indicator {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-grey-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  color: var(--color-secondary);
+  transition: var(--transition-fast);
+}
+
+.meditation-list-item:hover .track-play-indicator,
+.meditation-list-item.active .track-play-indicator {
+  background: var(--color-secondary);
+  color: white;
+}
+
+.track-details {
+  flex-grow: 1;
+}
+
+.track-details h4 {
+  font-size: 0.92rem;
+  color: var(--color-text-dark);
+  margin-bottom: 2px;
+}
+
+.track-details p {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  line-height: 1.4;
+}
+
+.track-duration {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+/* Zen Timer Panel */
+.meditation-timer-panel {
+  padding: 40px;
+  background: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.timer-panel-desc {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+  max-width: 340px;
+}
+
+.zen-timer-circle {
+  position: relative;
+  width: 200px;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.progress-ring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: rotate(-90deg);
+}
+
+.progress-ring-circle {
+  transition: stroke-dashoffset 1s linear;
+}
+
+.zen-timer-display {
+  font-family: var(--font-headings);
+  font-size: 2.8rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+}
+
+.timer-controls-box {
+  width: 100%;
+}
+
+.duration-selector-row {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.dur-btn {
+  background: var(--color-grey-light);
+  border: none;
+  width: 44px;
+  height: 36px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-family: var(--font-headings);
+  font-weight: 600;
+  font-size: 0.82rem;
+  transition: var(--transition-fast);
+}
+
+.dur-btn:hover, .dur-btn.active {
+  background: var(--color-secondary);
+  color: white;
+}
+
+.sound-selector-group {
+  margin-bottom: 30px;
+}
+
+.sound-selector-group label {
+  display: block;
+  text-align: center;
+  font-family: var(--font-headings);
+  font-weight: 600;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+  color: var(--color-text-dark);
+}
+
+.sounds-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.sound-btn {
+  background: white;
+  border: 1px solid var(--color-grey-light);
+  padding: 10px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  font-family: var(--font-headings);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-align: center;
+  transition: var(--transition-fast);
+  color: var(--color-text-muted);
+}
+
+.sound-btn:hover, .sound-btn.active {
+  border-color: var(--color-secondary);
+  color: var(--color-secondary);
+  background: rgba(76, 175, 80, 0.03);
+}
+
+.timer-actions {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.timer-actions button {
+  flex: 1;
+}
+
+/* Meditation Articles */
+.meditation-articles-section {
+  margin-top: 50px;
+  border-top: 1px solid var(--color-grey-light);
+  padding-top: 40px;
+}
+
+.meditation-articles-section h3 {
+  font-size: 1.25rem;
+  margin-bottom: 25px;
+}
+
+.article-card {
+  padding: 30px;
+}
+
+.art-summary {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin: 10px 0 20px 0;
+}
+
+.btn-read-art {
+  padding-left: 0;
+}
+
+/* Breathing Box Modal */
+.breathing-modal-content {
+  text-align: center;
+  max-width: 480px;
+}
+
+.breathing-modal-content h2 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.breathing-modal-content p {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  margin-bottom: 30px;
+}
+
+.breathing-circle-container {
+  width: 220px;
+  height: 220px;
+  margin: 0 auto 30px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breathing-indicator {
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(76, 175, 80, 0.15);
+  border: 2px solid var(--color-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-headings);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-secondary);
+  transition: all 4s linear; /* Smooth scaling transitions */
+}
+
+/* Dynamic breathing scales */
+.breathing-indicator.inhale {
+  transform: scale(1.4);
+  background: rgba(255, 107, 53, 0.2);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+.breathing-indicator.hold-full {
+  transform: scale(1.4);
+  background: rgba(255, 209, 102, 0.2);
+  border-color: var(--color-accent);
+  color: #D97706;
+}
+
+.breathing-indicator.exhale {
+  transform: scale(1.0);
+  background: rgba(76, 175, 80, 0.15);
+  border-color: var(--color-secondary);
+  color: var(--color-secondary);
+}
+
+.breathing-indicator.hold-empty {
+  transform: scale(1.0);
+  background: rgba(155, 93, 229, 0.15);
+  border-color: var(--color-tag-spiritual);
+  color: var(--color-tag-spiritual);
+}
+
+.breathing-timer {
+  z-index: 2;
+  font-family: var(--font-headings);
+  font-weight: 800;
+  font-size: 1.8rem;
+  color: var(--color-text-dark);
+}
+
+.breathing-instruction-box {
+  background: var(--color-grey-light);
+  padding: 16px;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  min-height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+/* Grounding Modal */
+.grounding-modal-content {
+  max-width: 500px;
+}
+
+.grounding-step-box {
+  background: var(--color-grey-light);
+  padding: 30px;
+  border-radius: var(--radius-lg);
+  margin-top: 20px;
+}
+
+.grounding-step-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.grounding-num-large {
+  font-family: var(--font-headings);
+  font-size: 4rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.grounding-step-header h3 {
+  font-size: 1.25rem;
+  color: var(--color-text-dark);
+}
+
+.grounding-step-instruction {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-grey-dark);
+  margin-bottom: 25px;
+}
+
+@media (max-width: 992px) {
+  .meditation-split-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .techniques-grid {
+    grid-template-columns: 1fr;
+  }
+  .sounds-grid {
+    grid-template-columns: 1fr;
+  }
+}

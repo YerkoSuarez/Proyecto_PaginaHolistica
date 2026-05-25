@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>VitaEquilibrio — Bienestar Holístico Cuerpo, Mente y Espíritu</title>
+  <meta name="description" content="Descubre VitaEquilibrio, tu plataforma integrada de nutrición saludable, entrenamiento físico dinámico y meditación consciente. El verdadero equilibrio es holístico.">
+  <meta name="keywords" content="bienestar holistico, nutricion consciente, meditación guiada, rutinas de yoga, calculadoras de salud, imc, macros, hidratacion">
+  <meta name="author" content="VitaEquilibrio">
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="VitaEquilibrio — Bienestar Holístico">
+  <meta property="og:description" content="Alimentación consciente, rutinas de ejercicio y meditación en un enfoque cuerpo-mente-espíritu.">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="modules/home/home.css">
+  <link rel="stylesheet" href="modules/recipes/recipes.css">
+  <link rel="stylesheet" href="modules/routines/routines.css">
+  <link rel="stylesheet" href="modules/meditation/meditation.css">
+  <link rel="stylesheet" href="modules/calculators/calculators.css">
+  <link rel="stylesheet" href="modules/shop/shop.css">
+  <link rel="stylesheet" href="modules/community/community.css">
+  <link rel="stylesheet" href="modules/profile/profile.css">
+</head>
+<body>
+
+  <div class="layout-container">
+    
+    <!-- Navbar Sticky -->
+    <header class="navbar" id="main-navbar"></header>
+
+    <!-- Main Content Container -->
+    <main id="app-main-content">
+      
+      <!-- Secciones de Módulos (Enrutado Dinámico) -->
+      <section id="sec-home" class="app-module-section"></section>
+      <section id="sec-recipes" class="app-module-section" style="display: none;"></section>
+      <section id="sec-routines" class="app-module-section" style="display: none;"></section>
+      <section id="sec-meditation" class="app-module-section" style="display: none;"></section>
+      <section id="sec-calculators" class="app-module-section" style="display: none;"></section>
+      <section id="sec-shop" class="app-module-section" style="display: none;"></section>
+      <section id="sec-community" class="app-module-section" style="display: none;"></section>
+      <section id="sec-profile" class="app-module-section" style="display: none;"></section>
+
+    </main>
+
+    <!-- Slide-in Carrito Lateral -->
+    <aside class="cart-sidebar" id="cart-sidebar"></aside>
+    <!-- Fondo oscuro difuminado para el carrito -->
+    <div class="cart-backdrop" id="cart-backdrop"></div>
+
+    <!-- Portal de Modales Global -->
+    <div class="modal-overlay" id="global-modal"></div>
+
+    <!-- Footer -->
+    <footer id="main-footer"></footer>
+
+  </div>
+
+  <!-- Scripts -->
+  <!-- 1. Capa de Datos y Estado Global -->
+  <script src="data/database.js"></script>
+
+  <!-- 2. Módulos Atómicos de la Plataforma -->
+  <script src="modules/home/home.js"></script>
+  <script src="modules/recipes/recipes.js"></script>
+  <script src="modules/routines/routines.js"></script>
+  <script src="modules/meditation/meditation.js"></script>
+  <script src="modules/calculators/calculators.js"></script>
+  <script src="modules/shop/shop.js"></script>
+  <script src="modules/community/community.js"></script>
+  <script src="modules/profile/profile.js"></script>
+
+  <!-- 3. Componentes Compartidos -->
+  <script src="shared/navbar.js"></script>
+  <script src="shared/footer.js"></script>
+
+  <!-- 4. Script de Inicialización Principal -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      // Inicializar Navbar y Footer globales
+      window.VitaEquilibrio.Navbar.init();
+      window.VitaEquilibrio.Footer.init();
+
+      // Cargar Sidebar del Carrito
+      window.VitaEquilibrio.Modules.Shop.renderCartSidebar();
+
+      // Enrutar a la pestaña activa guardada en el estado o cargar "home" por defecto
+      const savedTab = window.VitaEquilibrio.State.activeTab || "home";
+      window.VitaEquilibrio.Router.navigate(savedTab);
+
+      // Event listener para cerrar el carrito al hacer clic en el fondo difuminado
+      const backdrop = document.getElementById("cart-backdrop");
+      if (backdrop) {
+        backdrop.addEventListener("click", () => {
+          window.VitaEquilibrio.Modules.Shop.toggleCart(false);
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>

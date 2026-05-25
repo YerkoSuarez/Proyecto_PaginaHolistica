@@ -1,0 +1,304 @@
+/* --- PROFILE MODULE STYLING --- */
+
+.profile-header-card {
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  background: white;
+  margin-bottom: 40px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.profile-avatar-large {
+  font-size: 5rem;
+  background: var(--color-grey-light);
+  width: 110px;
+  height: 110px;
+  border-radius: var(--radius-round);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.profile-main-info {
+  flex-grow: 1;
+}
+
+.profile-main-info h2 {
+  font-size: 1.8rem;
+  color: var(--color-text-dark);
+}
+
+.profile-email {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin-bottom: 15px;
+}
+
+.profile-badges-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.user-points-badge {
+  background: rgba(255, 209, 102, 0.15);
+  color: #B45309;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 50px;
+}
+
+.user-level-badge {
+  background: rgba(76, 175, 80, 0.1);
+  color: var(--color-secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 6px 14px;
+  border-radius: 50px;
+}
+
+/* Streak Widget */
+.streak-widget-card {
+  background: var(--color-bg-clean);
+  border: 1px solid var(--color-grey-light);
+  padding: 20px 24px;
+  border-radius: var(--radius-lg);
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 250px;
+  box-shadow: var(--shadow-sm);
+}
+
+.streak-fire-icon {
+  font-size: 2.2rem;
+  filter: grayscale(1);
+  opacity: 0.5;
+  transition: var(--transition-smooth);
+}
+
+.streak-fire-icon.active {
+  filter: none;
+  opacity: 1;
+  animation: pulse 1.5s infinite alternate;
+}
+
+.streak-text-box {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.streak-num {
+  font-family: var(--font-headings);
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  line-height: 1;
+}
+
+.streak-lbl {
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  font-weight: 600;
+}
+
+/* Profile Sub-tabs */
+.profile-sub-tabs {
+  display: flex;
+  gap: 12px;
+  border-bottom: 2px solid var(--color-grey-light);
+  margin-bottom: 30px;
+  padding-bottom: 2px;
+}
+
+.p-sub-tab-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-headings);
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  padding: 10px 20px;
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.p-sub-tab-btn:hover {
+  color: var(--color-primary);
+}
+
+.p-sub-tab-btn.active {
+  color: var(--color-primary);
+}
+
+.p-sub-tab-btn.active::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--color-primary);
+  border-radius: 2px;
+}
+
+/* Favorites Layout lists */
+.profile-fav-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+.fav-column-box {
+  padding: 30px;
+}
+
+.fav-column-box h4 {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--color-grey-light);
+  padding-bottom: 10px;
+}
+
+.fav-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.fav-list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-bg-clean);
+  padding: 14px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-grey-light);
+  cursor: pointer;
+  transition: var(--transition-fast);
+}
+
+.fav-list-item:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+}
+
+.fav-list-item strong {
+  font-size: 0.9rem;
+  color: var(--color-text-dark);
+}
+
+.fav-list-item .meta {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+  margin-top: 4px;
+}
+
+.remove-fav-btn {
+  background: none;
+  border: none;
+  color: #EF4444;
+  cursor: pointer;
+  font-size: 0.85rem;
+  padding: 6px;
+  transition: var(--transition-fast);
+}
+
+.remove-fav-btn:hover {
+  transform: scale(1.2);
+}
+
+.empty-favs-text {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  font-style: italic;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* History logs list layout */
+.history-card {
+  padding: 30px;
+}
+
+.history-card h4 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+.history-list-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.history-log-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--color-bg-clean);
+  padding: 16px 20px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-grey-light);
+}
+
+.log-date {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  min-width: 90px;
+}
+
+.log-indicator {
+  display: flex;
+  flex-direction: column;
+}
+
+.log-indicator strong {
+  font-size: 0.9rem;
+  color: var(--color-text-dark);
+}
+
+.log-indicator span {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.log-status {
+  font-size: 0.85rem;
+}
+
+/* Settings Form */
+.settings-card {
+  padding: 30px;
+}
+
+.settings-card h4 {
+  font-size: 1.15rem;
+  margin-bottom: 6px;
+}
+
+@media (max-width: 992px) {
+  .profile-fav-columns {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .profile-header-card {
+    padding: 24px;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .streak-widget-card {
+    width: 100%;
+  }
+}

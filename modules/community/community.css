@@ -1,0 +1,357 @@
+/* --- COMMUNITY MODULE STYLING --- */
+
+.community-grid-layout {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 40px;
+}
+
+/* New Post Card */
+.new-post-card {
+  padding: 24px;
+  margin-bottom: 30px;
+}
+
+.new-post-card h3 {
+  font-size: 1.1rem;
+  margin-bottom: 15px;
+}
+
+.new-post-actions-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.post-cat-selector {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.select-sm {
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  background: var(--color-grey-light);
+}
+
+/* Feed Filters */
+.feed-filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 24px;
+  overflow-x: auto;
+  padding-bottom: 5px;
+}
+
+.feed-filter-btn {
+  background: white;
+  border: 1px solid var(--color-grey-light);
+  padding: 8px 14px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: var(--font-headings);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: var(--transition-fast);
+  white-space: nowrap;
+}
+
+.feed-filter-btn:hover, .feed-filter-btn.active {
+  background: var(--color-primary);
+  color: white;
+  border-color: var(--color-primary);
+}
+
+/* Forum Feed Post */
+.forum-feed {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 40px;
+}
+
+.feed-post-card {
+  padding: 24px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--color-grey-light);
+  padding-bottom: 12px;
+}
+
+.post-author-avatar {
+  background: var(--color-grey-light);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.post-author-info {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.post-author-name {
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--color-text-dark);
+}
+
+.post-author-badge-tag {
+  font-size: 0.72rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.post-meta-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.post-cat-tag {
+  background: rgba(76, 175, 80, 0.1);
+  color: var(--color-secondary);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 4px;
+  text-transform: uppercase;
+}
+
+.post-time {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
+
+.post-body {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--color-text-dark);
+  margin-bottom: 20px;
+}
+
+.post-actions-row {
+  display: flex;
+  gap: 15px;
+  border-top: 1px solid var(--color-grey-light);
+  padding-top: 12px;
+}
+
+.post-action-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-family: var(--font-headings);
+  font-weight: 600;
+  color: var(--color-text-muted);
+  transition: var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.post-action-btn:hover {
+  color: var(--color-primary);
+}
+
+.post-action-btn.liked {
+  color: var(--color-primary);
+}
+
+/* Comments Section */
+.post-comments-section {
+  background: var(--color-bg-clean);
+  border-radius: var(--radius-md);
+  padding: 16px;
+  margin-top: 15px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.comment-item {
+  font-size: 0.8rem;
+  line-height: 1.4;
+  border-bottom: 1px solid rgba(0,0,0,0.03);
+  padding-bottom: 6px;
+}
+
+.comment-item strong {
+  color: var(--color-text-dark);
+}
+
+.comment-item span {
+  color: var(--color-text-muted);
+}
+
+.comment-input-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.comment-input-form input {
+  flex-grow: 1;
+  background: white;
+}
+
+/* Side column card styles */
+.community-side-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.side-card {
+  padding: 24px;
+}
+
+.side-card h3 {
+  font-size: 1.15rem;
+  margin-bottom: 4px;
+}
+
+.side-card-desc {
+  font-size: 0.78rem;
+  color: var(--color-text-muted);
+  margin-bottom: 20px;
+  line-height: 1.4;
+}
+
+/* Leaderboard */
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.leaderboard-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-grey-light);
+  background: white;
+  gap: 12px;
+}
+
+.leaderboard-item.highlighted {
+  border-color: var(--color-secondary);
+  background: rgba(76, 175, 80, 0.03);
+}
+
+.rank-badge {
+  font-size: 1.1rem;
+  font-weight: 800;
+  width: 24px;
+  text-align: center;
+}
+
+.rank-name-box {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.rank-name-box strong {
+  font-size: 0.88rem;
+  color: var(--color-text-dark);
+}
+
+.rank-badge-name {
+  font-size: 0.7rem;
+  color: var(--color-primary);
+  font-weight: 500;
+}
+
+.rank-points {
+  font-family: var(--font-headings);
+  font-size: 0.88rem;
+  font-weight: 800;
+  color: var(--color-text-dark);
+}
+
+/* Insignias / Badges Catalog */
+.badges-catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.badge-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: var(--color-bg-clean);
+  border: 1px solid var(--color-grey-light);
+  padding: 15px 8px;
+  border-radius: var(--radius-md);
+  position: relative;
+  transition: var(--transition-fast);
+}
+
+.badge-item.locked {
+  filter: grayscale(1);
+  opacity: 0.6;
+}
+
+.badge-item.unlocked {
+  border-color: var(--color-accent);
+  background: rgba(255, 209, 102, 0.05);
+}
+
+.badge-icon-large {
+  font-size: 2.2rem;
+  margin-bottom: 6px;
+}
+
+.badge-name-lbl {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--color-text-dark);
+}
+
+.badge-status-tick {
+  position: absolute;
+  top: 5px;
+  right: 8px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  color: var(--color-secondary);
+}
+
+.badge-item.locked .badge-status-tick {
+  color: var(--color-text-muted);
+}
+
+@media (max-width: 992px) {
+  .community-grid-layout {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
